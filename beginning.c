@@ -8,7 +8,7 @@ int main() {
     printf("Set the time (HH,MM,SS):");
     scanf("%d %d %d", &h, &m, &s);
 
-    if(h < 1 || h > 60){printf("ERROR!");return 0;}
+    if(h < 1 || h > 12){printf("ERROR!");return 0;}
     if(m < 0 || m >= 60){printf("ERROR!");return 0;}
     if(s < 0 || s >= 60){printf("ERROR!");return 0;}
 
